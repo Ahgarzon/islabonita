@@ -122,6 +122,20 @@
   .menu-cta p{color:var(--muted);margin-bottom:16px}
   @media(max-width:640px){.menu-grid{grid-template-columns:1fr}}
 
+  /* ---------- CARTA COMPLETA (precios reales) ---------- */
+  .cat{margin-bottom:46px}
+  .cat-h{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+  .cat-h .ic{font-size:1.4rem;line-height:1}
+  .cat-h h3{font-size:1.5rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);white-space:nowrap;min-width:0}
+  .cat-h::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .items{display:grid;grid-template-columns:repeat(2,1fr);gap:2px 44px}
+  .it{display:flex;align-items:baseline;gap:8px;padding:10px 2px;border-bottom:1px dashed rgba(240,180,69,.12)}
+  .it .nm{color:var(--ink);font-size:.97rem;font-weight:500;overflow-wrap:break-word;min-width:0}
+  .it .dots{flex:1;border-bottom:1px dotted var(--faint);transform:translateY(-4px);min-width:14px;opacity:.7}
+  .it .pr{font-family:'Oswald',sans-serif;font-weight:600;color:var(--gold-soft);font-size:.98rem;white-space:nowrap}
+  .menu-note{color:var(--faint);font-size:.84rem;text-align:center;margin-top:6px;font-style:italic}
+  @media(max-width:700px){.items{grid-template-columns:1fr;gap:0}.cat-h h3{font-size:1.28rem}}
+
   /* ---------- EXPERIENCIA / EVENTOS ---------- */
   .exp{background:linear-gradient(180deg,#140f09,#0e0c09)}
   .exp-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
@@ -269,36 +283,135 @@
       <h2>Para comer, brindar y quedarse</h2>
       <p>Cocina a la parrilla, cervezas siempre heladas y coctelería para acompañar la noche.</p>
     </div>
-    <div class="menu-grid">
-      <div class="mcard">
-        <div class="ic">🔥</div>
-        <h3>Parrilla a la brasa</h3>
-        <p>Carnes, costillas y cortes al carbón, en su punto y con el humo justo. La especialidad de la casa.</p>
-        <div class="k">Nuestro fuerte cada noche</div>
-      </div>
-      <div class="mcard">
-        <div class="ic">🍢</div>
-        <h3>Picadas para compartir</h3>
-        <p>Tablas y picadas para la mesa — perfectas para acompañar la cerveza y alargar el plan entre amigos.</p>
-        <div class="k">Ideal para compartir</div>
-      </div>
-      <div class="mcard">
-        <div class="ic">🍺</div>
-        <h3>Cervezas heladas</h3>
-        <p>Cerveza siempre bien fría para el partido, la parrilla o el brindis. Grill &amp; Beer, como debe ser.</p>
-        <div class="k">Siempre a temperatura</div>
-      </div>
-      <div class="mcard">
-        <div class="ic">🍸</div>
-        <h3>Cócteles de autor</h3>
-        <p>Coctelería colorida y bien montada para las noches especiales. El plan romántico o la celebración.</p>
-        <div class="k">Preparados al momento</div>
+    <!-- PLATOS FUERTES -->
+    <div class="cat">
+      <div class="cat-h"><span class="ic">🔥</span><h3>Platos Fuertes</h3></div>
+      <div class="items">
+        <div class="it"><span class="nm">Costillas BBQ</span><span class="dots"></span><span class="pr">$39.000</span></div>
+        <div class="it"><span class="nm">Filet Miñón</span><span class="dots"></span><span class="pr">$50.000</span></div>
+        <div class="it"><span class="nm">Suprema Champiñones</span><span class="dots"></span><span class="pr">$39.000</span></div>
+        <div class="it"><span class="nm">Suprema Miel Mostaza</span><span class="dots"></span><span class="pr">$36.000</span></div>
+        <div class="it"><span class="nm">Salmón Miel Mostaza</span><span class="dots"></span><span class="pr">$50.000</span></div>
+        <div class="it"><span class="nm">Salmón al Ajillo</span><span class="dots"></span><span class="pr">$50.000</span></div>
+        <div class="it"><span class="nm">Churrasco</span><span class="dots"></span><span class="pr">$42.000</span></div>
+        <div class="it"><span class="nm">Churrasco con Champiñones</span><span class="dots"></span><span class="pr">$48.000</span></div>
+        <div class="it"><span class="nm">Babe Beef</span><span class="dots"></span><span class="pr">$45.000</span></div>
+        <div class="it"><span class="nm">Lomo Saltado</span><span class="dots"></span><span class="pr">$42.000</span></div>
+        <div class="it"><span class="nm">Lomo de Cerdo</span><span class="dots"></span><span class="pr">$36.000</span></div>
+        <div class="it"><span class="nm">Hamburguesa islaBonita</span><span class="dots"></span><span class="pr">$24.000</span></div>
+        <div class="it"><span class="nm">Alitas BBQ</span><span class="dots"></span><span class="pr">$25.000</span></div>
+        <div class="it"><span class="nm">Nuggets de Pollo + Papa a la Francesa</span><span class="dots"></span><span class="pr">$20.000</span></div>
       </div>
     </div>
-    <div class="menu-cta">
-      <p>¿Querés ver la carta completa con todos los platos y precios?</p>
-      <a class="btn btn-wa btn-lg" href="https://wa.me/573136347333?text=Hola%20Isla%20Bonita%20%F0%9F%91%8B%20me%20pas%C3%A1s%20la%20carta%20completa%20por%20favor" target="_blank" rel="noopener">Pedir la carta por WhatsApp</a>
+
+    <!-- PLATOS DE EVENTO -->
+    <div class="cat">
+      <div class="cat-h"><span class="ic">🍽️</span><h3>Platos de Evento</h3></div>
+      <div class="items">
+        <div class="it"><span class="nm">Plato Evento · Proteína Costilla</span><span class="dots"></span><span class="pr">$47.000</span></div>
+        <div class="it"><span class="nm">Plato Evento · Suprema Champiñones</span><span class="dots"></span><span class="pr">$47.000</span></div>
+        <div class="it"><span class="nm">Plato Evento · Proteína Churrasco</span><span class="dots"></span><span class="pr">$50.000</span></div>
+        <div class="it"><span class="nm">Plato Evento · Lomo de Cerdo</span><span class="dots"></span><span class="pr">$44.000</span></div>
+        <div class="it"><span class="nm">Plato Evento · Suprema Miel Mostaza</span><span class="dots"></span><span class="pr">$44.000</span></div>
+        <div class="it"><span class="nm">Plato 2 Proteínas</span><span class="dots"></span><span class="pr">$55.000</span></div>
+        <div class="it"><span class="nm">PROMO Costillas BBQ + Cerveza</span><span class="dots"></span><span class="pr">$36.000</span></div>
+      </div>
     </div>
+
+    <!-- ENTRADAS -->
+    <div class="cat">
+      <div class="cat-h"><span class="ic">🍢</span><h3>Entradas</h3></div>
+      <div class="items">
+        <div class="it"><span class="nm">Empanadas</span><span class="dots"></span><span class="pr">$14.000</span></div>
+        <div class="it"><span class="nm">Carantanta</span><span class="dots"></span><span class="pr">$14.000</span></div>
+        <div class="it"><span class="nm">Patacón con Hogao</span><span class="dots"></span><span class="pr">$14.000</span></div>
+        <div class="it"><span class="nm">Porción de Papas</span><span class="dots"></span><span class="pr">$6.000</span></div>
+        <div class="it"><span class="nm">Porción de Champiñones</span><span class="dots"></span><span class="pr">$7.000</span></div>
+      </div>
+    </div>
+
+    <!-- CERVEZAS Y BEBIDAS -->
+    <div class="cat">
+      <div class="cat-h"><span class="ic">🍺</span><h3>Cervezas y Bebidas</h3></div>
+      <div class="items">
+        <div class="it"><span class="nm">Cerveza Heineken 250ml</span><span class="dots"></span><span class="pr">$8.000</span></div>
+        <div class="it"><span class="nm">Cerveza Corona</span><span class="dots"></span><span class="pr">$12.000</span></div>
+        <div class="it"><span class="nm">Cerveza Club Colombia</span><span class="dots"></span><span class="pr">$8.000</span></div>
+        <div class="it"><span class="nm">Cerveza Poker (lata)</span><span class="dots"></span><span class="pr">$8.000</span></div>
+        <div class="it"><span class="nm">Cerveza Budweiser</span><span class="dots"></span><span class="pr">$8.000</span></div>
+        <div class="it"><span class="nm">Cerveza Águila Light</span><span class="dots"></span><span class="pr">$8.000</span></div>
+        <div class="it"><span class="nm">Michelada</span><span class="dots"></span><span class="pr">$2.500</span></div>
+        <div class="it"><span class="nm">Michelada Soda</span><span class="dots"></span><span class="pr">$2.500</span></div>
+        <div class="it"><span class="nm">Michelada Águila Light</span><span class="dots"></span><span class="pr">$2.500</span></div>
+        <div class="it"><span class="nm">Smirnoff Ice</span><span class="dots"></span><span class="pr">$15.000</span></div>
+        <div class="it"><span class="nm">Jugo Hit</span><span class="dots"></span><span class="pr">$6.000</span></div>
+        <div class="it"><span class="nm">Gaseosa 250ml</span><span class="dots"></span><span class="pr">$6.000</span></div>
+        <div class="it"><span class="nm">Agua botella 500ml</span><span class="dots"></span><span class="pr">$5.000</span></div>
+        <div class="it"><span class="nm">Soda personal</span><span class="dots"></span><span class="pr">$6.000</span></div>
+        <div class="it"><span class="nm">Soda 1.5 litro</span><span class="dots"></span><span class="pr">$12.000</span></div>
+        <div class="it"><span class="nm">Soda Italiana</span><span class="dots"></span><span class="pr">$15.000</span></div>
+        <div class="it"><span class="nm">Jugo Natural (en agua)</span><span class="dots"></span><span class="pr">$8.000</span></div>
+        <div class="it"><span class="nm">Jugo en Leche</span><span class="dots"></span><span class="pr">$10.000</span></div>
+        <div class="it"><span class="nm">Jarra de Jugo</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Limonada Natural</span><span class="dots"></span><span class="pr">$10.000</span></div>
+        <div class="it"><span class="nm">Limonada Frappe</span><span class="dots"></span><span class="pr">$12.000</span></div>
+        <div class="it"><span class="nm">Limonada Cerezada</span><span class="dots"></span><span class="pr">$12.000</span></div>
+        <div class="it"><span class="nm">Limonada Hierbabuena</span><span class="dots"></span><span class="pr">$12.000</span></div>
+        <div class="it"><span class="nm">Limonada de Coco</span><span class="dots"></span><span class="pr">$12.000</span></div>
+        <div class="it"><span class="nm">Jarra Limonada</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Jarra Limonada Cerezada</span><span class="dots"></span><span class="pr">$40.000</span></div>
+        <div class="it"><span class="nm">Jarra Limonada Coco</span><span class="dots"></span><span class="pr">$45.000</span></div>
+        <div class="it"><span class="nm">Descorche</span><span class="dots"></span><span class="pr">$30.000</span></div>
+      </div>
+    </div>
+
+    <!-- COCTELES Y LICORES -->
+    <div class="cat">
+      <div class="cat-h"><span class="ic">🍸</span><h3>Cócteles y Licores</h3></div>
+      <div class="items">
+        <div class="it"><span class="nm">Mojito Clásico</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Margarita Clásico</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Margarita Blue</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Margarita Tommy</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Daikiri Clásico</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Daikiri Tommy</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Laguna Azul</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Caipirosca</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Southside</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Cabeza de Jabalí</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Tequila Sunrise</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Long Island Ice Tea</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Coctel Sin Alcohol</span><span class="dots"></span><span class="pr">$12.000</span></div>
+        <div class="it"><span class="nm">Shot de Tequila</span><span class="dots"></span><span class="pr">$20.000</span></div>
+        <div class="it"><span class="nm">Copa de Champaña</span><span class="dots"></span><span class="pr">$4.000</span></div>
+        <div class="it"><span class="nm">Botella de Champaña</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Vino Gato Negro</span><span class="dots"></span><span class="pr">$80.000</span></div>
+        <div class="it"><span class="nm">Agte. Caucano Media (S/ azúcar)</span><span class="dots"></span><span class="pr">$50.000</span></div>
+        <div class="it"><span class="nm">Agte. Caucano Botella (S/ azúcar)</span><span class="dots"></span><span class="pr">$90.000</span></div>
+        <div class="it"><span class="nm">Ron Viejo de Caldas Media</span><span class="dots"></span><span class="pr">$55.000</span></div>
+        <div class="it"><span class="nm">Ron Viejo de Caldas Botella</span><span class="dots"></span><span class="pr">$100.000</span></div>
+        <div class="it"><span class="nm">Tequila José Cuervo Media</span><span class="dots"></span><span class="pr">$90.000</span></div>
+        <div class="it"><span class="nm">Tequila José Cuervo Botella</span><span class="dots"></span><span class="pr">$150.000</span></div>
+        <div class="it"><span class="nm">Whisky Old Parr Botella</span><span class="dots"></span><span class="pr">$280.000</span></div>
+        <div class="it"><span class="nm">Buchanan's Botella</span><span class="dots"></span><span class="pr">$280.000</span></div>
+      </div>
+    </div>
+
+    <!-- OTROS / EXTRAS -->
+    <div class="cat">
+      <div class="cat-h"><span class="ic">🍰</span><h3>Postres y Extras</h3></div>
+      <div class="items">
+        <div class="it"><span class="nm">Postre Eduardo Santos</span><span class="dots"></span><span class="pr">$12.000</span></div>
+        <div class="it"><span class="nm">Torta (porción)</span><span class="dots"></span><span class="pr">$6.000</span></div>
+        <div class="it"><span class="nm">Sala de Fuego</span><span class="dots"></span><span class="pr">$30.000</span></div>
+        <div class="it"><span class="nm">Fogata pequeña</span><span class="dots"></span><span class="pr">$10.000</span></div>
+        <div class="it"><span class="nm">Decoración Sencilla</span><span class="dots"></span><span class="pr">$45.000</span></div>
+        <div class="it"><span class="nm">Vaso Coca-Cola</span><span class="dots"></span><span class="pr">$6.000</span></div>
+        <div class="it"><span class="nm">Recipiente para llevar</span><span class="dots"></span><span class="pr">$2.000</span></div>
+      </div>
+    </div>
+
+    <p class="menu-note">Precios en pesos colombianos (COP). Sujetos a cambios sin previo aviso.</p>
   </div>
 </section>
 
